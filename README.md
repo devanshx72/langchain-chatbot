@@ -11,7 +11,7 @@ A simple conversational chatbot. Demonstrates raw LLM interaction, Streamlit ses
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 - [LangChain](https://langchain.com) — LLM framework
 - [Google Gemini](https://aistudio.google.com) — Language model
@@ -19,7 +19,7 @@ A simple conversational chatbot. Demonstrates raw LLM interaction, Streamlit ses
 
 ---
 
-## 🚀 Running Locally
+## Running Locally
 
 **1. Clone the repo**
 ```bash
@@ -57,7 +57,7 @@ streamlit run Home.py
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 langchain-chatbot/
